@@ -1,0 +1,41 @@
+.container {
+    max-width: 100%;
+}
+
+.div {
+    display: flex;
+    margin-top: 4rem;
+    justify-content: center;
+    width: auto;
+}
+
+
+.nav {
+    display: flex;
+    align-items: center;
+    top:0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+}
+
+    .nav-menu {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 1,5rem;
+    width: 100%;
+    background-color: hsl(228, 15%, 15%);
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    list-style-type: none;
+    color: aliceblue;
+}
+.nav-item:hover {
+    color:red;
+}
+
+
